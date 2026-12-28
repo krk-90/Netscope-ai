@@ -1,4 +1,4 @@
-"""Evaluate the Network Debugger's real Supabase vector retrieval.
+"""Evaluate Netscope AI's real Supabase vector retrieval.
 
 Set the same SUPABASE_* and GOOGLE_* environment variables used by the app.
 Results are written locally and are safe to commit only if they contain no
