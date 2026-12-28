@@ -1,4 +1,4 @@
-"""Evaluate the Network Debugger's hybrid (vector + keyword) retrieval.
+"""Evaluate Netscope AI's hybrid (vector + keyword) retrieval.
 
 Mirrors run_rag_retrieval_eval.py exactly but uses the hybrid retriever so
 results from both scripts are directly comparable.
