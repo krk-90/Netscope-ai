@@ -25,7 +25,7 @@ load_dotenv(dotenv_path=Path(__file__).resolve().parents[2] / ".env", override=F
 
 if os.getenv("LANGCHAIN_API_KEY") or os.getenv("LANGSMITH_API_KEY"):
     os.environ.setdefault("LANGCHAIN_TRACING_V2", "true")
-    os.environ.setdefault("LANGSMITH_PROJECT", "debugger agent")
+    os.environ.setdefault("LANGSMITH_PROJECT", "Netscope AI")
 
 SUPABASE_URL = os.getenv("SUPABASE_URL")
 SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
@@ -75,8 +75,8 @@ async def lifespan(app: FastAPI):
 
 
 router = FastAPI(
-    title="DEBUGGER-AGENT",
-    description="AI agent for debugging network issues.",
+    title="Netscope AI",
+    description="AI-powered network diagnostics and troubleshooting.",
     version="1.0.0",
     lifespan=lifespan,
 )
