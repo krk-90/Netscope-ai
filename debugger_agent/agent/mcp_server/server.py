@@ -9,7 +9,7 @@ from typing import Any
 from mcp.server.fastmcp import FastMCP
 
 
-mcp = FastMCP("network-debugger")
+mcp = FastMCP("netscope-ai")
 
 
 def _run_command(command: list[str], timeout: int) -> dict[str, Any]:
