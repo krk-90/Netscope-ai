@@ -1,6 +1,6 @@
-# Network Debugger Agent (powered by Agentic RAG)
+# Netscope AI — Agentic Network Diagnostics
 
-An AI-powered network debugging agent that routes natural-language diagnostic requests (e.g. *"ping google.com"*, *"resolve github.com"*, *"check if port 443 is open on cloudflare.com"*) to specialized LLM agents, each backed by live network tools exposed over MCP (Model Context Protocol).
+Netscope AI is an AI-powered network diagnostics platform that routes natural-language diagnostic requests (e.g. *"ping google.com"*, *"resolve github.com"*, *"check if port 443 is open on cloudflare.com"*) to specialized LLM agents, each backed by live network tools exposed over MCP (Model Context Protocol).
 
 #live working URL:https://ai-security-log-analyst.onrender.com
 
@@ -33,7 +33,7 @@ Orchestrator ──▶ keyword-routes the query to one or more specialist agents
    MCP Bridge (LangChain MCP client)
         │
         ▼
-   Network Debugger MCP Server (FastMCP, streamable-http)
+   Netscope AI MCP Server (FastMCP, streamable-http)
         │
         ▼
    Real system calls (ping, tracert, socket, ssl, urllib)
@@ -76,8 +76,8 @@ The MCP server is written for the Linux environment used by the Render deploymen
 ## Installation
 
 ```bash
-git clone https://github.com/krk-90/Network-Debugger-Agent-powered-by-agentic-RAG.git
-cd Network-Debugger-Agent-powered-by-agentic-RAG
+git clone https://github.com/krk-90/Netscope-ai.git
+cd Netscope-ai
 
 python -m venv .venv
 
