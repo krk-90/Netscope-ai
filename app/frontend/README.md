@@ -1,6 +1,6 @@
-# Network Debugger AI Frontend
+# Netscope AI Frontend
 
-React + Vite frontend for the Network Debugger Agent.
+React + Vite frontend for Netscope AI.
 
 ## Run locally
 
@@ -25,7 +25,7 @@ Authentication and user data remain controlled by the existing FastAPI + Supabas
 
 - Supabase-backed authentication through the existing FastAPI auth routes
 - ChatGPT-style investigation workspace
-- Network Debugger, Quick Diagnosis, Deep Investigation, Security Analysis and Incident Analysis modes
+- Network diagnostics, Quick Diagnosis, Deep Investigation, Security Analysis and Incident Analysis modes
 - Target/environment/live-diagnostics/knowledge-base context controls
 - Agent diagnostic result cards
 - Responsive mobile drawer
